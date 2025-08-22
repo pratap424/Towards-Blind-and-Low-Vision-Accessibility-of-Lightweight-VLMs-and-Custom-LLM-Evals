@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Charades (Indoor) - Prompt + AD Guidelines",
+    "file": "data/results/charades_gpt4vad_nlp_eval.json",
+    "type": "nlp"
+  },
+  {
+    "name": "Charades (Indoor) - Prompt + Context + AD Guidelines",
+    "file": "data/results/charades_combined_nlp_eval.json",
+    "type": "nlp"
+  },
+  {
+    "name": "AVCaps (Outdoor) - Prompt + AD Guidelines",
+    "file": "data/results/avcaps_gpt4vad_nlp_eval.json",
+    "type": "nlp"
+  },
+  {
+    "name": "AVCaps (Outdoor) - Prompt + Context + AD Guidelines",
+    "file": "data/results/avcaps_combined_nlp_eval.json",
+    "type": "nlp"
+  },
+  {
+    "name": "Charades (Indoor) - Prompt + AD Guidelines",
+    "file": "data/results/charades_gpt4vad_custom_eval.json",
+    "type": "custom"
+  },
+  {
+    "name": "Charades (Indoor) - Prompt + Context + AD Guidelines",
+    "file": "data/results/charades_combined_custom_eval.json",
+    "type": "custom"
+  },
+  {
+    "name": "AVCaps (Outdoor) - Prompt + AD Guidelines",
+    "file": "data/results/avcaps_gpt4vad_custom_eval.json",
+    "type": "custom"
+  },
+  {
+    "name": "AVCaps (Outdoor) - Prompt + Context + AD Guidelines",
+    "file": "data/results/avcaps_combined_custom_eval.json",
+    "type": "custom"
+  }
+] 

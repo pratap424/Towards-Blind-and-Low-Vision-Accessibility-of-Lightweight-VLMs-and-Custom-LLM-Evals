@@ -1,0 +1,76 @@
+# Model Configuration for BLV Accessibility VLMs
+
+# Model Settings
+models:
+  smolvlm2_500m:
+    name: "HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+    device: "cpu"
+    dtype: "float32"
+    max_new_tokens: 1500
+    temperature: 0.01
+    min_keyframes: 3
+    max_keyframes: 5
+    
+  smolvlm2_2_2b:
+    name: "HuggingFaceTB/SmolVLM2-2.2B-Video-Instruct"
+    device: "cuda"  # or "cpu" for CPU-only inference
+    dtype: "float16"  # or "float32" for CPU
+    max_new_tokens: 1500
+    temperature: 0.01
+    min_keyframes: 3
+    max_keyframes: 5
+
+# Evaluation Settings
+evaluation:
+  ollama_url: "http://localhost:11434"
+  evaluator_model: "gpt-oss:20b"
+  timeout: 180
+  
+  # Standard NLP Metrics
+  nlp_metrics:
+    - "BLEU-1"
+    - "BLEU-4" 
+    - "METEOR"
+    - "ROUGE-L"
+    - "CIDEr"
+    - "SPICE"
+  
+  # Custom BLV Metrics
+  blv_metrics:
+    navigational_assistance:
+      - "Descriptiveness"
+      - "Objectivity" 
+      - "Accuracy"
+      - "Clarity"
+    
+    multi_context_blv:
+      - "Spatial_Orientation"
+      - "Social_Interaction"
+      - "Action_Event"
+      - "Aesthetic_Atmospheric"
+
+# Dataset Configurations
+datasets:
+  avcaps:
+    name: "AVCaps"
+    type: "outdoor"
+    ground_truth: "data/ground_truth/AvCaps_Qwen.json"
+    video_count: 424
+    
+  charades:
+    name: "Charades"
+    type: "indoor"
+    ground_truth: "data/ground_truth/Charades_Qwen.json"
+    video_count: 500
+
+# Processing Settings
+processing:
+  checkpoint_interval: 5
+  batch_size: 1
+  max_concurrent: 1
+  
+# Output Settings
+output:
+  save_intermediate: true
+  include_raw_responses: true
+  include_statistics: true

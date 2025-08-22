@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+.env
+.env.*
+
+# IDE
+.vscode/
+*.code-workspace
+.idea/
+
+# Data & results
+/data/results/
+results/
+logs/
+checkpoints/
+
+# Root-level experiment artifacts
+/*.json
+/*.csv
+/*.pdf
+/*.tex
+
+# Datasets & media (user-provided)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Large archives
+*.tar
+*.tar.*
+*.gz
+*.xz
+*.zip
+*.7z
+
+# Notebooks
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unused/archives
+unused/
+artifacts/
+releases/ 
