@@ -155,20 +155,11 @@ A comprehensive guide is available in `docs/REPRODUCE.md`, mapping each table an
 - Which files are authoritative? Everything under `src/` and `scripts/`.
 - What are legacy/duplicates? Root-level scripts named similarly to those in `src/` are legacy and have been removed. See `CLEANUP.md` for the full deletion plan.
 
-## Citation
-If this code helps your research, please cite our ICVGIP 2025 submission (ID 364).
 
-```
-@inproceedings{icvgip2025_blv_smolvlm,
-  title     = {Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals},
-  booktitle = {ICVGIP},
-  year      = {2025},\
-  note      = {Submission ID 364}
-}
 ```
 
 ## License
-MIT License. See `LICENSE`.
+
 
 ## Acknowledgements
 We thank the SmolVLM2 authors and the creators of the AVCaps and Charades datasets, and the accessibility community for guidance on AD best practices.
