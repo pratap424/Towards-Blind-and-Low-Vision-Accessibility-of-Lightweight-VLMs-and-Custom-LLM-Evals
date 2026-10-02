@@ -1,6 +1,6 @@
 # Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals
 
-This repository hosts the code used for the ICVGIP 2025 submission (ID 364): "Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals". It contains the prompting pipelines for SmolVLM2 model variants, the dual accessibility evaluation frameworks, and scripts to reproduce the quantitative results reported in the paper.
+This repository hosts the code used for the paper "Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals", published at the MMLoSo 2025 workshop (ACL). It contains the prompting pipelines for SmolVLM2 model variants, the dual accessibility evaluation frameworks, and scripts to reproduce the quantitative results reported in the paper.
 
 ## What this repo contains
 - Four prompting strategies evaluated on SmolVLM2-500M-Video-Instruct and SmolVLM2-2.2B-Video-Instruct

@@ -1,6 +1,6 @@
 # Repository Structure and File Organization
 
-This document summarizes where the code used in the ICVGIP 2025 paper (ID 364) lives. All paper-relevant code is under `src/` and `utils/`.
+This document summarizes where the code used in the MMLoSo 2025 (ACL Workshop) paper lives. All paper-relevant code is under `src/` and `utils/`.
 
 ## Directory tree (authoritative paths)
 ```

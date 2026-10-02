@@ -1,4 +1,4 @@
-# Reproducing the Paper Results (ICVGIP 2025, ID 364)
+# Reproducing the Paper Results (MMLoSo 2025, ACL Workshop)
 
 This document maps each figure/table in the paper to precise commands in this repository. Paths assume you run from the repository root (`waste/`).
 
